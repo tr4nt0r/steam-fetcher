@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] - 2026-04-12
+
+### Added
+
+- 23 tests for `AsyncSteamAuthClient` — coverage increased from 41% to 100%
+- 32 CLI integration tests via `typer.testing.CliRunner` — covers all game and user commands
+- `typer` and `aiolimiter` added to dev dependencies for test support
+
+### Changed
+
+- Overall test coverage increased from 89% to 90% (179 tests total)
+- Improved mkdocs theme: light/dark mode toggle, `Inter`/`JetBrains Mono` fonts, navigation tabs, code copy button, syntax highlighting, footer navigation
+
 ## [0.1.0] - 2026-04-12
 
 ### Added
@@ -69,4 +82,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - 130 tests, 91% coverage
 - Pre-commit hooks: ruff lint + format, trailing whitespace, end-of-file fixer
 
+[0.1.1]: https://github.com/cop1cat/steam-fetcher/releases/tag/v0.1.1
 [0.1.0]: https://github.com/cop1cat/steam-fetcher/releases/tag/v0.1.0

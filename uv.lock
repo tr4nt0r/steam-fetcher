@@ -1172,7 +1172,7 @@ wheels = [
 
 [[package]]
 name = "steam-fetcher"
-version = "0.1.0"
+version = "0.1.1"
 source = { editable = "." }
 dependencies = [
     { name = "httpx" },
@@ -1194,6 +1194,7 @@ cli = [
     { name = "typer" },
 ]
 dev = [
+    { name = "aiolimiter" },
     { name = "mkdocs-material" },
     { name = "mkdocs-static-i18n" },
     { name = "mypy" },
@@ -1203,6 +1204,7 @@ dev = [
     { name = "pytest-cov" },
     { name = "respx" },
     { name = "ruff" },
+    { name = "typer" },
 ]
 docs = [
     { name = "mkdocs-material" },
@@ -1225,6 +1227,7 @@ tests = [
 requires-dist = [
     { name = "aiolimiter", marker = "extra == 'all'", specifier = ">=1.1.0" },
     { name = "aiolimiter", marker = "extra == 'async'", specifier = ">=1.1.0" },
+    { name = "aiolimiter", marker = "extra == 'dev'", specifier = ">=1.1.0" },
     { name = "httpx", specifier = ">=0.27.0" },
     { name = "mkdocs-material", marker = "extra == 'dev'", specifier = ">=9.0.0" },
     { name = "mkdocs-material", marker = "extra == 'docs'", specifier = ">=9.0.0" },
@@ -1249,6 +1252,7 @@ requires-dist = [
     { name = "tenacity", specifier = ">=8.0.0" },
     { name = "typer", marker = "extra == 'all'", specifier = ">=0.12.0" },
     { name = "typer", marker = "extra == 'cli'", specifier = ">=0.12.0" },
+    { name = "typer", marker = "extra == 'dev'", specifier = ">=0.12.0" },
 ]
 provides-extras = ["async", "parquet", "sql", "cli", "all", "docs", "dev", "tests"]
 

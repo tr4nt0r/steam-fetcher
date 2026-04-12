@@ -1,7 +1,7 @@
 [project]
 name = "steam-fetcher"
 description = "Typed Python client for Steam Store and Web API"
-version = "0.1.0"
+version = "0.1.1"
 requires-python = ">=3.12"
 readme = "README.md"
 license = {text = "MIT"}
@@ -60,6 +60,8 @@ dev = [
     "pytest-cov>=5.0.0",
     "respx>=0.21.0",
     "ruff>=0.15.4",
+    "typer>=0.12.0",
+    "aiolimiter>=1.1.0",
 ]
 tests = [
     "pytest>=8.0.0",
