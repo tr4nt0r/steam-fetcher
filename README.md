@@ -1,9 +1,8 @@
 # steam-fetcher
 
 <p align="center">
-  <a href="https://pypi.org/project/steam-fetcher/"><img src="https://img.shields.io/pypi/v/steam-fetcher" alt="PyPI - Version"></a>
-  <a href="https://pypi.org/project/steam-fetcher/"><img src="https://img.shields.io/pypi/pyversions/steam-fetcher" alt="PyPI - Python Version"></a>
-  <a href="https://github.com/cop1cat/steam-fetcher/actions/workflows/ci.yml"><img src="https://github.com/cop1cat/steam-fetcher/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://pypi.org/project/steam-fetcher/"><img src="https://img.shields.io/pypi/v/steam-fetcher" alt="PyPI"></a>
+  <a href="https://pypi.org/project/steam-fetcher/"><img src="https://img.shields.io/pypi/pyversions/steam-fetcher" alt="Python"></a>
   <a href="https://github.com/cop1cat/steam-fetcher/blob/main/LICENSE"><img src="https://img.shields.io/github/license/cop1cat/steam-fetcher" alt="License"></a>
 </p>
 
