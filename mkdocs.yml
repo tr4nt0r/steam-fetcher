@@ -1,0 +1,39 @@
+site_name: steam-fetcher
+site_url: https://cop1cat.github.io/steam-fetcher
+repo_url: https://github.com/cop1cat/steam-fetcher
+repo_name: cop1cat/steam-fetcher
+
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: blue
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: folder
+      languages:
+        - locale: en
+          name: English
+          default: true
+          build: true
+          nav:
+            - Home: index.md
+            - Getting Started: getting-started.md
+            - API Reference:
+                - SteamClient: api/client.md
+                - SteamAuthClient: api/auth_client.md
+                - Models: api/models.md
+                - Exporters: api/exporters.md
+        - locale: ru
+          name: Русский
+          build: true
+          nav:
+            - Главная: index.md
+            - Начало работы: getting-started.md
+            - API:
+                - SteamClient: api/client.md
+                - SteamAuthClient: api/auth_client.md
+                - Модели: api/models.md
+                - Экспортеры: api/exporters.md
