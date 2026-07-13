@@ -3,7 +3,7 @@ from __future__ import annotations
 import logging
 from typing import TYPE_CHECKING
 
-from httpx import QueryParams
+from httpx import Client, QueryParams
 from pydantic import SecretStr
 
 from steam_fetcher.clients._steam_client import SteamClient
@@ -49,11 +49,13 @@ class SteamAuthClient(SteamClient):
         requests_per_minute: int = 200,
         retries: int = 3,
         timeout: float = 10.0,
+        session: Client | None = None,
     ) -> None:
         super().__init__(
             requests_per_minute=requests_per_minute,
             retries=retries,
             timeout=timeout,
+            session=session,
         )
         self._api_key = (
             SecretStr(api_key) if isinstance(api_key, str) else api_key

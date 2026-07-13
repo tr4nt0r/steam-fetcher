@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 import respx
-from httpx import Response
+from httpx import Client, Response
 
 from steam_fetcher.clients._steam_auth_client import SteamAuthClient
 from steam_fetcher.clients._steam_client import SteamClient
@@ -22,6 +22,15 @@ class TestSteamClientContextManager:
         with client:
             assert client._client is not None
         assert client._client is None
+
+    def test_inject_shared_session(self):
+        with Client() as session:
+            client = SteamClient(session=session)
+            assert client._client is not None
+            with client:
+                assert client._client is not None
+            assert client._client is not None
+            assert not client._client.is_closed
 
 
 class TestSteamClientGetGame:

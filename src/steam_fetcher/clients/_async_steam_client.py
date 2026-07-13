@@ -6,7 +6,7 @@ import sys
 from typing import TYPE_CHECKING, Self
 
 import httpx
-from httpx import QueryParams
+from httpx import AsyncClient, QueryParams
 from tenacity import (
     retry,
     retry_if_exception,
@@ -61,6 +61,7 @@ class AsyncSteamClient(BaseClient):
         retries: int = 3,
         timeout: float = 10.0,
         burst_size: int = 10,
+        session: AsyncClient | None = None,
     ) -> None:
         if "aiolimiter" not in sys.modules:
             raise ImportError(
@@ -76,7 +77,8 @@ class AsyncSteamClient(BaseClient):
         self._limiter: AsyncLimiter = AsyncLimiter(
             requests_per_minute, time_period
         )
-        self._client: httpx.AsyncClient | None = None
+        self._client = session
+        self._close_session = session is None
 
     async def __aenter__(self) -> Self:
         """
@@ -85,7 +87,8 @@ class AsyncSteamClient(BaseClient):
         Returns:
             Self: self
         """
-        self._client = httpx.AsyncClient(timeout=self._timeout)
+        if self._client is None:
+            self._client = AsyncClient(timeout=self._timeout)
         return self
 
     async def __aexit__(self, *args: object) -> None:
@@ -95,7 +98,7 @@ class AsyncSteamClient(BaseClient):
         Args:
             *args (object): Exception info.
         """
-        if self._client is not None:
+        if self._close_session and self._client is not None:
             await self._client.aclose()
             self._client = None
 

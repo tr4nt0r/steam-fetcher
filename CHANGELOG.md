@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 - Fixed a blocking I/O operation in the async event loop
+- Allow injecting a shared `httpx.Client` or `httpx.AsyncClient` session to `SteamClient`, `SteamAuthClient`, `AsyncSteamClient`, and `AsyncSteamAuthClient`
 
 ## [0.1.1] - 2026-04-12
 
