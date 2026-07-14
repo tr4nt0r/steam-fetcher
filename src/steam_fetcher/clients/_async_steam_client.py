@@ -1,6 +1,8 @@
 from __future__ import annotations
 
+import contextlib
 import logging
+import sys
 from typing import TYPE_CHECKING, Self
 
 import httpx
@@ -14,9 +16,10 @@ from tenacity import (
 
 from steam_fetcher.clients._base import BaseClient
 
-if TYPE_CHECKING:
+with contextlib.suppress(ImportError):
     from aiolimiter import AsyncLimiter
 
+if TYPE_CHECKING:
     from steam_fetcher.models.game import GameDetails
     from steam_fetcher.models.news import AppNews
     from steam_fetcher.models.player import (
@@ -59,14 +62,11 @@ class AsyncSteamClient(BaseClient):
         timeout: float = 10.0,
         burst_size: int = 10,
     ) -> None:
-        try:
-            from aiolimiter import AsyncLimiter
-        except ImportError as e:
+        if "aiolimiter" not in sys.modules:
             raise ImportError(
                 "aiolimiter is required for async clients. "
                 "Install it with: pip install steam-fetcher[async]"
-            ) from e
-
+            )
         super().__init__(
             retries=retries,
             timeout=timeout,
