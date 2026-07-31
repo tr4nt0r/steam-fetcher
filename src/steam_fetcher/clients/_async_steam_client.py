@@ -15,21 +15,21 @@ from tenacity import (
     wait_exponential,
 )
 
-from steam_fetcher.clients._base import BaseClient
+from ._base import BaseClient
 
 with contextlib.suppress(ImportError):
     from aiolimiter import AsyncLimiter
 
 if TYPE_CHECKING:
-    from steam_fetcher.models.game import GameDetails
-    from steam_fetcher.models.news import AppNews
-    from steam_fetcher.models.player import (
+    from ..models.game import GameDetails
+    from ..models.news import AppNews
+    from ..models.player import (
         GlobalAchievements,
         PlayerCount,
         ReviewSummary,
         SteamSpyDetails,
     )
-    from steam_fetcher.models.search import SearchResult
+    from ..models.search import SearchResult
 
 logger = logging.getLogger(__name__)
 

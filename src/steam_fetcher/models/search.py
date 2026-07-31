@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from pydantic import BaseModel, Field, HttpUrl
 
-from steam_fetcher.models.game import Platforms  # noqa: TC001
+from .game import Platforms  # noqa: TC001
 
 
 class SearchEntry(BaseModel):
