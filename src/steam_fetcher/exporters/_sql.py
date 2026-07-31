@@ -3,7 +3,7 @@ from __future__ import annotations
 import logging
 from typing import TYPE_CHECKING, Any
 
-from steam_fetcher.exporters._base import ExportError
+from ._base import ExportError
 
 if TYPE_CHECKING:
     import sqlalchemy as sa

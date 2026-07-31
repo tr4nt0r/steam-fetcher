@@ -3,14 +3,14 @@ from __future__ import annotations
 import re
 from typing import Any
 
-from steam_fetcher.models.game import (
+from ..models.game import (
     AppList,
     AppListEntry,
     GameDetails,
     Platforms,
 )
-from steam_fetcher.models.news import AppNews, NewsItem
-from steam_fetcher.models.player import (
+from ..models.news import AppNews, NewsItem
+from ..models.player import (
     AchievementSchema,
     GameSchema,
     GlobalAchievement,
@@ -23,8 +23,8 @@ from steam_fetcher.models.player import (
     SteamSpyDetails,
     UserStats,
 )
-from steam_fetcher.models.search import SearchEntry, SearchResult
-from steam_fetcher.models.user import (
+from ..models.search import SearchEntry, SearchResult
+from ..models.user import (
     Achievement,
     Avatar,
     Badge,

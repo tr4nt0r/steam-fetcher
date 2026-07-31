@@ -5,7 +5,7 @@ import logging
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from steam_fetcher.exporters._base import ExportError
+from ._base import ExportError
 
 if TYPE_CHECKING:
     from pydantic import BaseModel

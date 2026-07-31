@@ -6,12 +6,12 @@ from typing import TYPE_CHECKING
 from httpx import Client, QueryParams
 from pydantic import SecretStr
 
-from steam_fetcher.clients._steam_client import SteamClient
+from ._steam_client import SteamClient
 
 if TYPE_CHECKING:
-    from steam_fetcher.models.game import AppList
-    from steam_fetcher.models.player import GameSchema, UserStats
-    from steam_fetcher.models.user import (
+    from ..models.game import AppList
+    from ..models.player import GameSchema, UserStats
+    from ..models.user import (
         FriendList,
         GameAchievements,
         PlayerBan,
