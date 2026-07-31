@@ -3,7 +3,7 @@ from __future__ import annotations
 import logging
 from typing import TYPE_CHECKING
 
-from httpx import QueryParams
+from httpx import AsyncClient, QueryParams
 from pydantic import SecretStr
 
 from steam_fetcher.clients._async_steam_client import AsyncSteamClient
@@ -53,6 +53,7 @@ class AsyncSteamAuthClient(AsyncSteamClient):
         retries: int = 3,
         timeout: float = 10.0,
         burst_size: int = 10,
+        session: AsyncClient | None = None,
     ) -> None:
         super().__init__(
             requests_per_minute=requests_per_minute,
@@ -60,6 +61,7 @@ class AsyncSteamAuthClient(AsyncSteamClient):
             retries=retries,
             timeout=timeout,
             burst_size=burst_size,
+            session=session,
         )
         self._api_key = (
             SecretStr(api_key) if isinstance(api_key, str) else api_key

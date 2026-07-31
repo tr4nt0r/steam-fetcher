@@ -6,7 +6,7 @@ import time
 from typing import TYPE_CHECKING, Self
 
 import httpx
-from httpx import QueryParams
+from httpx import Client, QueryParams
 from tenacity import (
     retry,
     retry_if_exception,
@@ -54,12 +54,14 @@ class SteamClient(BaseClient):
         requests_per_minute: int = 200,
         retries: int = 3,
         timeout: float = 10.0,
+        session: Client | None = None,
     ) -> None:
         super().__init__(
             retries=retries,
             timeout=timeout,
         )
-        self._client: httpx.Client | None = None
+        self._client = session
+        self._close_session = session is None
         self._rpm = requests_per_minute
         self._min_interval = (
             60.0 / requests_per_minute if requests_per_minute > 0 else 0
@@ -74,7 +76,8 @@ class SteamClient(BaseClient):
         Returns:
             Self: self
         """
-        self._client = httpx.Client(timeout=self._timeout)
+        if self._client is None:
+            self._client = Client(timeout=self._timeout)
         return self
 
     def __exit__(self, *args: object) -> None:
@@ -84,7 +87,7 @@ class SteamClient(BaseClient):
         Args:
             *args (object): Exception info.
         """
-        if self._client is not None:
+        if self._close_session and self._client is not None:
             self._client.close()
             self._client = None
 

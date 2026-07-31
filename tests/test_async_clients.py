@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 import respx
-from httpx import Response
+from httpx import AsyncClient, Response
 
 from steam_fetcher.clients._async_steam_auth_client import AsyncSteamAuthClient
 from steam_fetcher.clients._async_steam_client import AsyncSteamClient
@@ -22,6 +22,15 @@ class TestAsyncSteamClientContextManager:
         async with client:
             assert client._client is not None
         assert client._client is None
+
+    async def test_inject_shared_session(self):
+        async with AsyncClient() as session:
+            client = AsyncSteamClient(session=session)
+            assert client._client is not None
+            async with client:
+                assert client._client is not None
+            assert client._client is not None
+            assert not client._client.is_closed
 
 
 class TestAsyncSteamClientGetGame:
