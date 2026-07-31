@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://cop1cat.github.io/steam-fetcher/</loc>
+        <lastmod>2026-07-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cop1cat.github.io/steam-fetcher/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://cop1cat.github.io/steam-fetcher/ru/"/>
+    </url>
+    <url>
+        <loc>https://cop1cat.github.io/steam-fetcher/getting-started/</loc>
+        <lastmod>2026-07-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cop1cat.github.io/steam-fetcher/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://cop1cat.github.io/steam-fetcher/ru/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://cop1cat.github.io/steam-fetcher/api/auth_client/</loc>
+        <lastmod>2026-07-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cop1cat.github.io/steam-fetcher/api/auth_client/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://cop1cat.github.io/steam-fetcher/ru/api/auth_client/"/>
+    </url>
+    <url>
+        <loc>https://cop1cat.github.io/steam-fetcher/api/client/</loc>
+        <lastmod>2026-07-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cop1cat.github.io/steam-fetcher/api/client/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://cop1cat.github.io/steam-fetcher/ru/api/client/"/>
+    </url>
+    <url>
+        <loc>https://cop1cat.github.io/steam-fetcher/api/exporters/</loc>
+        <lastmod>2026-07-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cop1cat.github.io/steam-fetcher/api/exporters/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://cop1cat.github.io/steam-fetcher/ru/api/exporters/"/>
+    </url>
+    <url>
+        <loc>https://cop1cat.github.io/steam-fetcher/api/models/</loc>
+        <lastmod>2026-07-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cop1cat.github.io/steam-fetcher/api/models/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://cop1cat.github.io/steam-fetcher/ru/api/models/"/>
+    </url>
+    <url>
+        <loc>https://cop1cat.github.io/steam-fetcher/ru/</loc>
+        <lastmod>2026-07-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://cop1cat.github.io/steam-fetcher/ru/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cop1cat.github.io/steam-fetcher/"/>
+    </url>
+    <url>
+        <loc>https://cop1cat.github.io/steam-fetcher/ru/getting-started/</loc>
+        <lastmod>2026-07-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://cop1cat.github.io/steam-fetcher/ru/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cop1cat.github.io/steam-fetcher/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://cop1cat.github.io/steam-fetcher/ru/api/auth_client/</loc>
+        <lastmod>2026-07-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://cop1cat.github.io/steam-fetcher/ru/api/auth_client/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cop1cat.github.io/steam-fetcher/api/auth_client/"/>
+    </url>
+    <url>
+        <loc>https://cop1cat.github.io/steam-fetcher/ru/api/client/</loc>
+        <lastmod>2026-07-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://cop1cat.github.io/steam-fetcher/ru/api/client/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cop1cat.github.io/steam-fetcher/api/client/"/>
+    </url>
+    <url>
+        <loc>https://cop1cat.github.io/steam-fetcher/ru/api/exporters/</loc>
+        <lastmod>2026-07-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://cop1cat.github.io/steam-fetcher/ru/api/exporters/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cop1cat.github.io/steam-fetcher/api/exporters/"/>
+    </url>
+    <url>
+        <loc>https://cop1cat.github.io/steam-fetcher/ru/api/models/</loc>
+        <lastmod>2026-07-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://cop1cat.github.io/steam-fetcher/ru/api/models/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://cop1cat.github.io/steam-fetcher/api/models/"/>
+    </url>
+</urlset>
