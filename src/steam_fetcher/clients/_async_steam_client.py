@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import asyncio
 import contextlib
 import logging
 import sys
@@ -88,7 +89,9 @@ class AsyncSteamClient(BaseClient):
             Self: self
         """
         if self._client is None:
-            self._client = AsyncClient(timeout=self._timeout)
+            self._client = await asyncio.to_thread(
+                AsyncClient, timeout=self._timeout
+            )
         return self
 
     async def __aexit__(self, *args: object) -> None:
